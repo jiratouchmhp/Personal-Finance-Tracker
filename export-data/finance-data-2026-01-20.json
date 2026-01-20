@@ -1,0 +1,26 @@
+{
+  "version": "1.0",
+  "exportDate": "2026-01-20T06:30:33.936Z",
+  "expenses": [
+    {
+      "amount": 222,
+      "category": "shopping",
+      "description": "",
+      "date": "2026-01-20T05:47:43.359Z",
+      "id": "1768888067557"
+    },
+    {
+      "amount": 111,
+      "category": "food",
+      "description": "",
+      "date": "2026-01-20T05:47:38.590Z",
+      "id": "1768888062699"
+    }
+  ],
+  "budgets": [
+    {
+      "category": "food",
+      "amount": 111
+    }
+  ]
+}
